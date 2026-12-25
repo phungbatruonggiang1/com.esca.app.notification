@@ -1,0 +1,8 @@
+{
+  "id": "vn.sparc.esca.notification",
+  "title": "Notifications",
+  "type": "native",
+  "main": "/usr/bin/esca-notification-ui",
+  "user": "weston",
+  "removable": false
+}
